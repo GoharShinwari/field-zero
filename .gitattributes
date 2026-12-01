@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.glb binary
+*.bin binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.wav binary
+*.ogg binary
+*.zip binary
+
+# Keep upstream notices in their original text format.
+game/licenses/*.txt -whitespace
+game/public/assets/field-zero/attribution/*.txt -whitespace

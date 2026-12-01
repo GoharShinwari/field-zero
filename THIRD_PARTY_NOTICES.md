@@ -1,0 +1,20 @@
+# Third-party notices
+
+These notices apply to the identified third-party files. The [runtime provenance inventory](game/ASSET_SOURCES.md) maps models, textures, animations and audio to their pack editions and original files. The [in-game Credits](game/public/assets/field-zero/credits.html) ships with the build along with required notices.
+
+| Component | License and distribution |
+| --- | --- |
+| Quaternius models and motion | CC0 1.0. Ultimate Modular Males, both Universal Animation Library Standard releases, and the Standard Downtown City, Stylized Nature, Medieval Village and Fantasy Props MegaKits. Used by the avatars, NPCs, dormant clone animation, vegetation and Breakwater's buildings and public spaces. [Runtime asset inventory](game/ASSET_SOURCES.md) · [Quaternius packs](https://quaternius.com/) |
+| Kenney kits | CC0 1.0. Checked the retained City Kit Commercial 2.1, Industrial 2.0, Suburban 2.0, Roads, Car Kit, Furniture Kit, Particle Pack and Input Prompts 1.5 archives. Used by district scenery, furniture, vehicles, particle sprites and the Tab glyph. [Kenney assets](https://kenney.nl/assets) |
+| KayKit | CC0 1.0. Checked the downloaded Forest Nature 1.0, Dungeon 1.1, Furniture Bits 1.0, Resource Bits 1.0 and Medieval Hexagon 1.0 packs used by Windmere. [Kay Lousberg](https://kaylousberg.com/) |
+| Game-icons.net ability glyphs | CC BY 3.0. The 21 runtime silhouettes match the contributor paths in the downloaded SVG collection. Credit Lorc, Delapouite, Carl Olsen and Sbed, link the source and license, and identify the interface tint. [Upstream license](https://game-icons.net/about.html) · [Shipped attribution](game/public/assets/field-zero/attribution/game-icons.txt) |
+| Screaming Brain Studios cloud-cover sources | CC0 1.0. The two Cloudy Skyboxes images used to derive the runtime cloud mask are from the checked panorama pack. [Cloudy Skyboxes](https://opengameart.org/content/cloudy-skyboxes-0) |
+| rubberduck stream, waterfall and thunder | CC0 1.0. The exact clips come from the author's 100 CC0 SFX #2 archive. [100 CC0 SFX #2](https://opengameart.org/content/100-cc0-sfx-2) |
+| Antoinemax (Antoine Goumain) rain and woodland loops | CC BY 4.0. The downloaded Nature Sounds Pack contains both source clips. FIELD ZERO shortens, crossfades and resamples them to mono. Preserve attribution, license and changes. [Nature Sounds Pack](https://opengameart.org/content/nature-sounds-pack) · [Shipped license](game/public/assets/field-zero/attribution/CC-BY-4.0.txt) |
+| Three.js 0.170.0 | MIT. Renderer and addons including GLTFLoader, skeleton utilities, postprocessing and Reflector. [Source](https://github.com/mrdoob/three.js/tree/r170) · [Shipped license](game/public/assets/field-zero/attribution/Three.js-LICENSE.txt) |
+| Rapier JavaScript compatibility 0.14.0 | Apache 2.0. Rapier by Dimforge supplies the physics engine and WebAssembly runtime. [Source](https://github.com/dimforge/rapier.js) · [Shipped license](game/public/assets/field-zero/attribution/Rapier-LICENSE.txt) |
+| WaterNoiseLUT | MIT. The lookup generator from boona13 is included in `waterNoise.ts`. The water presentation also draws on Three Stylized Water by xuchaozou and Uber Stylized Water by MatrixRex. [boona13 source](https://github.com/boona13/threejs-grass-water-shaders) · [Reference implementation](https://github.com/xuchaozou/three-stylized-water) · [Shipped license](game/public/assets/field-zero/attribution/WaterNoiseLUT-MIT.txt) |
+
+The checked CC0 assets can be distributed in the public source tree and browser build. The attributed assets can be distributed in both with their notices. No restriction requiring a runtime omission was found in the checked third-party assets. Source-only tools and their transitive licenses are identified by the lockfile. The game uses browser and operating-system fonts, procedural sounds, and project content such as terrain shaders and the FIELD ZERO mark.
+
+Original game code and project content have no owner-selected public license. See [publication decisions](docs/development/PUBLICATION.md) for the remaining owner approvals.

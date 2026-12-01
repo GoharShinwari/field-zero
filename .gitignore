@@ -1,0 +1,35 @@
+# Generated frontend files
+node_modules/
+dist/
+.vite/
+.cache/
+coverage/
+*.tsbuildinfo
+
+# Editor and machine configuration
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.local
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.key
+*.log
+*.tmp
+
+# Private downloads, history, and review outputs
+/archive/
+/asset_library/
+/assets/
+/new-assets/
+/review/
+*.zip
+*.7z
+*.rar
+*.webm
+*.mp4

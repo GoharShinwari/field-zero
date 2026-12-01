@@ -1,0 +1,10 @@
+FIELD ZERO ability glyphs
+
+Icons made by Lorc, Delapouite, Carl Olsen and Sbed. Available on https://game-icons.net under Creative Commons Attribution 3.0 Unported.
+License: https://creativecommons.org/licenses/by/3.0/
+The original silhouettes are tinted by FIELD ZERO's interface masks.
+
+Lorc: quick-slash, feathered-wing, wingfoot, teleport, body-swapping, ghost, glowing-hands, tornado, stone-block, water-splash, portal, explosion-rays, sands-of-time, over-infinity, two-shadows, paw-print, crown.
+Delapouite: resize, cube.
+Carl Olsen: flame.
+Sbed: electric.
